@@ -1,0 +1,9 @@
+Author checks with Python 3.12.3, assertions enabled. No platform verdict.
+
+check.py
+3 sites: covariance tests 162 strict both sides 144 raw vs centered reversals 75 ratio checks 324
+6 sites: covariance tests 15309 strict both sides 15246 raw vs centered reversals 10905 ratio checks 139968
+
+controls.py
+star covariance, mixed field x1, x2, zero: 10010/15123 2/3 2/3
+symmetrized pin mixture vs free variance: 5/2 2
